@@ -47,3 +47,32 @@
 .slideshow-controls [data-slide-toggle] { display: none; }
 
 @media (prefers-reduced-motion: reduce) { [data-slideshow] > .hero-media { transition: none; } }
+
+/* Phone: bare arrows at the lower corners of the opening photograph. */
+@media (max-width: 40rem) {
+  [data-slideshow] .hero-content {
+    padding-bottom: calc(3.75rem + env(safe-area-inset-bottom, 0px));
+  }
+  [data-slideshow] .slideshow-controls {
+    top: auto;
+    bottom: calc(4px + env(safe-area-inset-bottom, 0px));
+    left: max(12px, env(safe-area-inset-left, 0px));
+    right: max(12px, env(safe-area-inset-right, 0px));
+    padding: 0;
+    transform: none;
+    justify-content: space-between;
+  }
+  [data-slideshow] .slideshow-controls button {
+    appearance: none;
+    width: 44px; min-width: 44px;
+    height: 44px; min-height: 44px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: #fff;
+    font-size: 21px;
+    line-height: 1;
+    text-shadow: 0 1px 4px #000;
+  }
+}
